@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Premium Design</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AYOUB<span style="color:var(--primary)">.DEV</span></div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content reveal">
+                <p class="gradient-text">FULL STACK ENGINEER</p>
+                <h1>Building Robust <span class="gradient-text">Systems</span> & Dynamic Interfaces.</h1>
+                <p>Specialized in Java/Spring Boot and Angular ecosystems. With 4 years of experience delivering secure,
+                    high-performance microservices and web applications.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            <div class="about-grid reveal">
+                <div class="about-text">
+                    <h3>Engineering Robust Solutions</h3>
+                    <p>I am a Full Stack Engineer with a Master's in Digital Management and Full Stack Engineering. My
+                        expertise lies in mastering the backend with <strong>Java Spring Boot</strong> and creating
+                        dynamic frontends with <strong>Angular</strong>.</p>
+                    <p>I thrive in Agile environments, experienced in microservices architecture, API integration, and
+                        database optimization. Whether it's a monolithic legacy system or a modern cloud-native app, I
+                        deliver clean, maintainable code.</p>
+                    <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="assets/cv.pdf" class="btn btn-primary" download><i class="fas fa-download"></i>
+                            Download CV</a>
+                        <a href="https://www.linkedin.com/in/ayoub-lamghari-a0177b36b/" target="_blank"
+                            class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://github.com/lamghariayoub84" target="_blank" class="btn btn-outline"><i
+                                class="fab fa-github"></i> GitHub</a>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>4+</h3>
+                            <p>Years Exp</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>Master's</h3>
+                            <p>Degree</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="about-visual">
+                    <img src="assets/mypic.png" alt="Ayoub Profile Picture"
+                        style="width: 90%; border-radius: 20px; box-shadow: var(--shadow-md); border: 4px solid white;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (NEW) -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title reveal">My <span>Journey</span></h2>
+            <div class="timeline reveal">
+
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Oct 2025 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Developer</h3>
+                        <h4>Ark-x</h4>
+                        <p>Building complete applications (CRUD, JWT auth, dashboards). Leveraging Microservices,
+                            Hexagonal Architecture, and Spring Security.</p>
+                        <div class="tech-stack-mini">
+                            <span>Java</span><span>Spring Boot</span><span>Angular</span><span>Docker</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Feb 2021 - May 2025</div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Developer</h3>
+                        <h4>Twins-Fès</h4>
+                        <p>Web application development, production bug fixing, and version control. Optimized schemas
+                            and deployed solutions.</p>
+                        <div class="tech-stack-mini">
+                            <span>Java</span><span>Spring</span><span>JSP</span><span>Angular 12</span><span>SQL
+                                Server</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Sep 2019 - Jan 2020</div>
+                    <div class="timeline-content">
+                        <h3>Mobile Developer</h3>
+                        <h4>Ant-sources-Fès</h4>
+                        <p>Development of mobile applications using cross-platform technologies.</p>
+                        <div class="tech-stack-mini">
+                            <span>Ionic</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Tech <span>Stack</span></h2>
+            <div class="skills-grid reveal">
+                <div class="skill-card">
+                    <i class="fab fa-java skill-icon" style="color: #f89820;"></i>
+                    <h3>Java Ecosystem</h3>
+                    <p>Spring Boot, Spring Data JPA, Hibernate, Security</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-angular skill-icon" style="color: #dd0031;"></i>
+                    <h3>Frontend</h3>
+                    <p>Angular 14+, TypeScript, HTML5, CSS3, Bootstrap</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database skill-icon" style="color: #2dd4bf;"></i>
+                    <h3>Data & Tools</h3>
+                    <p>PostgreSQL, MySQL, SQL Server, Docker, Git</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-network-wired skill-icon" style="color: #a855f7;"></i>
+                    <h3>Architecture</h3>
+                    <p>Microservices, REST APIs, Hexagonal, MVC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Selected <span>Work</span></h2>
+            <div class="projects-grid reveal">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-globe" style="font-size: 4rem; color: #059669;"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">JPA</span>
+                        </div>
+                        <h3>E-Services Portal</h3>
+                        <p>Ministry of Environment. Backend development, workflow automation, i18n support, and user
+                            authentication/permission management.</p>
+                        <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line" style="font-size: 4rem; color: #2563eb;"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Spring Security</span>
+                            <span class="tag">Angular</span>
+                        </div>
+                        <h3>Management Portal</h3>
+                        <p>CNOPS Internal System. HR modules, project management workflows, and complex data modeling
+                            with automatic table generation.</p>
+                        <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-mobile-screen" style="font-size: 4rem; color: #7c3aed;"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Ionic</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                        <h3>Mobile Application</h3>
+                        <p>Cross-platform mobile solution developed for Ant-sources using Ionic framework.</p>
+                        <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-container reveal">
+                <h2>Let's Work Together</h2>
+                <p>Have a project in mind? I'm currently available for freelance work and open to new opportunities.</p>
+                <a href="mailto:lamghariayoub84@gmail.com" class="btn btn-primary">Say Hello</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Developed By ME.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
